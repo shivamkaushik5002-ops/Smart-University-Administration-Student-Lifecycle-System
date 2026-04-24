@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-UniversityManagementApplication<ums>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.university.ums.UniversityManagementApplication",
+            "projectName": "ums",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
